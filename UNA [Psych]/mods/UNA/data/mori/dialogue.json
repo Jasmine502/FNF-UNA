@@ -1,137 +1,144 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "confused",
-			"text": "Holy forking shirtballs. That's a LOT of infodump."
-		},
-		{
-			"speed": 0.045,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "I'ma need a whole wiki to even begin to process allat!"
-		},
-		{
-			"speed": 0.07,
-			"portrait": "littleghost",
-			"boxState": "normal",
-			"expression": "sad",
-			"text": "I'm so sorry. I... didn't mean for any of this to happen..."
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Don't be, Ghost! Without you, I never would've met my soulmate."
-		},
-		{
-			"speed": 0.04,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "excited",
-			"text": "Type shit!!!"
-		},
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "confused",
-			"text": "Also, does that make you, like... my grand parent? If you made mumzy."
-		},
-		{
-			"speed": 0.055,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "shocked",
-			"text": "But wait, your sister created my girl. So..."
-		},
-		{
-			"speed": 0.065,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "worried",
-			"text": "I have a headache."
-		},
-		{
-			"speed": 0.06,
-			"portrait": "littleghost",
-			"boxState": "normal",
-			"expression": "happy",
-			"text": "Hehe, don't worry. It's more of a creator and creation thing, not genetics."
-		},
-		{
-			"speed": 0.035,
-			"portrait": "pj",
-			"boxState": "angry",
-			"expression": "embarrassed",
-			"text": "PHEW! THAT WOULD'VE BEEN FUCKED UP."
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "explaining",
-			"text": "That makes sense. And it would be a bit strange to call you the parent of an entire planet."
-		},
-		{
-			"speed": 0.07,
-			"portrait": "littleghost",
-			"boxState": "normal",
-			"expression": "happy",
-			"text": "Mhm!"
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Why don't you tell us about your time here, Ghost?"
-		},
-		{
-			"speed": 0.04,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "excited",
-			"text": "Yeah! Even if we won't remember any of this, it's always healthy to vent!"
-		},
-		{
-			"speed": 0.02,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "cheeky",
-			"text": ""
-		},
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "cheeky",
-			"text": "Like in Am-"
-		},
-		{
-			"speed": 0.07,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "wry",
-			"text": "Stop."
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Ghost, would you be comfortable sharing your experience?"
-		},
-		{
-			"speed": 0.07,
-			"portrait": "littleghost",
-			"boxState": "normal",
-			"expression": "excited",
-			"text": "Hehe, thank you for asking. Sure!"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Holy forking shirtballs. That's a LOT of infodump."
+        },
+        {
+            "speed": 0.045,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I'ma need a whole wiki to even begin to process allat!"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "littleghost",
+            "boxState": "normal",
+            "expression": "sad",
+            "text": "I'm so sorry. I... didn't mean for any of this to happen..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Don't be, Ghost! Without you, I never would've met my soulmate."
+        },
+        {
+            "speed": 0.04,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Type shit!!!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Also, does that make you, like... my grand parent? If you made mumzy."
+        },
+        {
+            "speed": 0.055,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "But wait, your sister created my girl. So..."
+        },
+        {
+            "speed": 0.065,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "I have a headache."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "littleghost",
+            "boxState": "normal",
+            "expression": "happy",
+            "text": "Hehe, don't worry. It's more of a creator and creation thing, not genetics."
+        },
+        {
+            "speed": 0.035,
+            "portrait": "pj",
+            "boxState": "angry",
+            "expression": "embarrassed",
+            "text": "PHEW! THAT WOULD'VE BEEN FUCKED UP."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "explaining",
+            "text": "That makes sense."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "explaining",
+            "text": "And it would be a bit strange to call you the parent of an entire planet."
+        },
+        {
+            "speed": 0.07,
+            "portrait": "littleghost",
+            "boxState": "normal",
+            "expression": "happy",
+            "text": "Mhm!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Why don't you tell us about your time here, Ghost?"
+        },
+        {
+            "speed": 0.04,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Yeah! Even if we won't remember any of this, it's always healthy to vent!"
+        },
+        {
+            "speed": 0.02,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": ""
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Like in Am-"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "wry",
+            "text": "Stop."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Ghost, would you be comfortable sharing your experience?"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "littleghost",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Hehe, thank you for asking. Sure!"
+        }
+    ]
 }

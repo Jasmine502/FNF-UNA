@@ -1,0 +1,80 @@
+[
+	{
+		"save": "emotions",
+		"name": "emotions",
+		"description": "Complete PJ and OJ's date night (Week 0) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "beans",
+		"name": "Beans",
+		"description": "Complete XERBERUS (Week 1) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "dysphoria",
+		"name": "Dysphoria",
+		"description": "Complete Little Ghost (Week 2) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "blry",
+		"name": "BLRY",
+		"description": "Complete BLRY (Week 3) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "reality",
+		"name": "world's first reality",
+		"description": "Complete Ego (Week 4) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "diabolical",
+		"name": "DIABOLICAL",
+		"description": "Complete Xerberus & Id (Week 5) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "error",
+		"name": "my lost ERROR",
+		"description": "Complete B. Kyu (Week 6) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "death",
+		"name": "death of a star",
+		"description": "Complete Asteria (Week 7) in Story Mode.",
+		"hidden": false
+	},
+	{
+		"save": "udex",
+		"name": "Udex #15",
+		"description": "Complete Ryno (SERUS).",
+		"hidden": false
+	},
+	{
+		"save": "levelup",
+		"name": "Level Up!",
+		"description": "Achieve a Full Combo (no misses, no bads) on any song on Hard difficulty.",
+		"hidden": false
+	},
+	{
+		"save": "drugs",
+		"name": "drugs being sold at the park",
+		"description": "Survive Super Dustin's Fuel rush in XP on Hard with 90%+ accuracy.",
+		"hidden": false
+	},
+	{
+		"save": "eye3",
+		"name": "eye3",
+		"description": "Keep an eye on the walls...",
+		"hidden": false
+	},
+	{
+		"save": "welcome",
+		"name": "WELCOME TO UNA",
+		"description": "Complete all songs in FNF - UNA.",
+		"hidden": false
+	}
+]

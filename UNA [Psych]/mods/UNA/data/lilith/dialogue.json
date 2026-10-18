@@ -1,11 +1,74 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "id",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Mar. On your knees, little god."
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "tired",
+            "text": "Ghh... He's not holding back at all! Pops, it's me, Starlight!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "How pitiful. Look at your little girlfriend hyperventilating in the corner!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "When KOL and I plunged Vaporia into darkness, we broke stronger toys than you two."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "K-KOL... I can still hear the engines... the blood... PJ, she's inside your dad's head!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Oh, you're flexing KOL now?! You had to groom a concussed street-racing robot after a car crash,"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "cuz nobody with a working brain cell would ever love your crusty, gothic-reject ass!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Watch your tongue, little star, or I'll have your own father tear your soulmate's heart out while you watch!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "PJ, wait -- listen underneath her voice! I can hear Mr. X's heartbeat fighting back!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "...Run... Starlight... Camille..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Run?! Hell naw, fam! Play that guitar riff for Mum -- we're dragging my Pops back right now!"
+        }
+    ]
 }

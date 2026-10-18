@@ -1,11 +1,116 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "angry",
-			"expression": "shocked",
-			"text": "this is NOT kawaii-desu ne!!"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Ayy, we're back on Kolanekros! Wait... why are we on the set of KHAOS!?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Is Kixxie filming an episode?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "Jas... stop. Don't step any closer. Look at your father."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Pops?! Why are all three of his eyes pitch black?! That's his Shadow Form!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Aww, look who blinked in uninvited. The little hybrid..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "and Love's defective, eyeless little runaway."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "N-no... That voice... I-Id?! PJ, we have to get out of here, NOW!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Still wearing those filthy bandages over the empty sockets we carved out of your skull, Camille?"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "You trembled just like that when I held you down for Love."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "S-stop... please, don't let her near me, Jas, I can't breathe --"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "SHUT YOUR ROTTEN FUCKING MOUTH, YOU PARASITIC SLAG!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Speak to my girl like that one more time and I'll rip all three of your eyes out myself!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Ooh, fiery! Just like your father -- who belongs to ME. Xerberus, darling... crush them."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "intense",
+            "text": "..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I'm right here, my tangerine, she's not laying a finger on you!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Pops, snap the fuck out of it -- this isn't you!"
+        }
+    ]
 }

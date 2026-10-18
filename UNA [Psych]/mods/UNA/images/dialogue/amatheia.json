@@ -8,15 +8,23 @@
 	"image": "ama_dia_temp",
 	"animations": [
 		{
-			"idle_offsets": [
-				-2,
-				-24
-			],
-			"loop_offsets": [
-				-2,
-				-24
-			],
+			"idle_offsets": [-2, -24],
+			"loop_offsets": [-2, -24],
 			"anim": "talk",
+			"idle_name": "AMA dia0013",
+			"loop_name": "AMA dia"
+		},
+		{
+			"idle_offsets": [-2, -24],
+			"loop_offsets": [-2, -24],
+			"anim": "excited",
+			"idle_name": "AMA dia0013",
+			"loop_name": "AMA dia"
+		},
+		{
+			"idle_offsets": [-2, -24],
+			"loop_offsets": [-2, -24],
+			"anim": "happy",
 			"idle_name": "AMA dia0013",
 			"loop_name": "AMA dia"
 		}

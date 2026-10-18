@@ -1,33 +1,32 @@
--- x and y positions of the stage
-local x = -1200;
-local y = -500;
-local scale = 1;
+-- ============================================================
+-- Stage: E.Y.E.S. Precinct (Kolanekros) - Week 12 (Chief Pato)
+-- ============================================================
+local x = -1200
+local y = -500
+local scale = 1
 
 function onCreate()
-    -- background 
-    makeLuaSprite('EyesPrecint', 'eyes_precint/eyes_precint', x, y);
-    addLuaSprite('EyesPrecint', false);
-    scaleObject('EyesPrecint', scale, scale);
-    
-    -- Add other visual elements for the book stage
-    -- You can add more sprites, animations, or effects as needed
-    
-    -- Example for animated elements if needed:
-    -- makeAnimatedLuaSprite('element_name', 'thebook_stage/element_file', x, y);
-    -- addLuaSprite('element_name', false);
-    -- luaSpriteAddAnimationByPrefix('element_name', 'anim_name', 'prefix', 24, true);
-    -- objectPlayAnimation('element_name', 'anim_name', false);
-    -- scaleObject('element_name', scale, scale);
+    -- E.Y.E.S. Precinct background
+    makeLuaSprite('EyesPrecint', 'eyes_precint/eyes_precint', x, y)
+    scaleObject('EyesPrecint', scale, scale)
+    addLuaSprite('EyesPrecint', false)
+
+    -- Subtle E.Y.E.S. police siren light overlay (HUD/Game ambience)
+    if not lowQuality then
+        makeLuaSprite('siren_overlay', '', -1200, -500)
+        makeGraphic('siren_overlay', 3200, 1800, 'FF0033')
+        setScrollFactor('siren_overlay', 0, 0)
+        setProperty('siren_overlay.alpha', 0)
+        setBlendMode('siren_overlay', 'add')
+        addLuaSprite('siren_overlay', true)
+    end
 end
 
 function onBeatHit()
-    -- Add beat-specific animations or events if needed
+    if not lowQuality and flashingLights and curBeat >= 16 then
+        local col = (curBeat % 2 == 0) and 'FF1E38' or '1E6BFF'
+        makeGraphic('siren_overlay', 3200, 1800, col)
+        setProperty('siren_overlay.alpha', 0.08)
+        doTweenAlpha('siren_fade', 'siren_overlay', 0, (crochet / 1000) * 0.85, 'quadOut')
+    end
 end
-
-function onStepHit()
-    -- Add step-specific events if needed
-end
-
-function onUpdate(elapsed)
-    -- Add per-frame updates if needed
-end 

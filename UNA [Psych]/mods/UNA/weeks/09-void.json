@@ -1,32 +1,32 @@
 {
-	"storyName": "Be Loved",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"weekBefore": "07-asteria",
-	"startUnlocked": false,
-	"weekCharacters": [
-		"mom",
-		"littleghost",
-		""
-	],
-	"songs": [
-		[
-			"void",
-			"mom",
-			[
-				0,
-				0,
-				0
-			]
-		]
-	],
-	"hideStoryMode": false,
-	"weekName": "Custom Week",
-	"hiddenUntilUnlocked": true
+    "storyName":  "Be Loved",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "",
+    "freeplayColor":  [
+                          45,
+                          45,
+                          65
+                      ],
+    "weekBefore":  "07-asteria",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "mom",
+                           "littleghost",
+                           ""
+                       ],
+    "songs":  [
+                  [
+                      "void",
+                      "mom",
+                      [
+                          0,
+                          0,
+                          0
+                      ]
+                  ]
+              ],
+    "hideStoryMode":  false,
+    "weekName":  "Week 9",
+    "hiddenUntilUnlocked":  false
 }

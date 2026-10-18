@@ -1,11 +1,88 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "shocked",
-			"text": "everythings hurts... so MUCH!!!"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Huh...? Where's OJ? Why does everything look like lined notebook paper...?"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Wait... I know this handwriting. I'm inside The Book?!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "And standing right there is..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Hello, Starlight. Look how tall you've grown."
+        },
+        {
+            "speed": 0.07,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shy",
+            "text": "M-Mum...? Azzy? No way... I'm dreaming, right?"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shy",
+            "text": "Everything hurts just looking at you..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I'm only a sketch left in these pages, my love."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "A memory waiting to hear your voice one more time."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shy",
+            "text": "I miss you so much, Mum..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shy",
+            "text": "Pops tries to hide it with his rum, and I try to joke it off, but..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shy",
+            "text": "it still hurts."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I know, sweetheart. Let it out. Sing with me."
+        }
+    ]
 }

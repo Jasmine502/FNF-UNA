@@ -1,0 +1,32 @@
+{
+    "storyName": "UNA",
+    "difficulties": "Hard",
+    "hideFreeplay": false,
+    "weekBackground": "",
+    "freeplayColor": [
+        0,
+        0,
+        0
+    ],
+    "weekBefore": "12-pato",
+    "startUnlocked": false,
+    "weekCharacters": [
+        "",
+        "",
+        ""
+    ],
+    "songs": [
+        [
+            "hello",
+            "blank",
+            [
+                0,
+                0,
+                0
+            ]
+        ]
+    ],
+    "hideStoryMode": true,
+    "hiddenUntilUnlocked": true,
+    "weekName": "Epilogue"
+}

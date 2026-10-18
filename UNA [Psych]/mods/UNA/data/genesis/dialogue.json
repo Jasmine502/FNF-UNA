@@ -1,11 +1,53 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.07,
-			"portrait": "ego",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "WAAA WAAA WAAAAAAA"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "HOL' UP! Where did the floor go?! Where did the throne room go?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "The air... there's no ground, no time, no sound. PJ, hold my hand!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I gotchu, pookie, I'm not letting go! Is this... The Void?!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Before the collapse. Before the stars were torn into the sky."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "When I was the only light in the darkness..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Look upon our world's first reality."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Come - let us remember how creation began!"
+        }
+    ]
 }

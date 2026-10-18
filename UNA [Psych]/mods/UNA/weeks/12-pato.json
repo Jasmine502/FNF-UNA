@@ -1,27 +1,32 @@
 {
-	"storyName": "El Pato Guerrero",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "pato",
-	"weekBefore": "07-asteria",
-	"startUnlocked": false,
-	"weekCharacters": [
-		"pato",
-		"pj",
-		"oj"
-	],
-	"hideStoryMode": false,
-	"songs": [
-		[
-			"un pato loco",
-			"pato",
-			[
-				39,
-				162,
-				45
-			]
-		]
-	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "El Pato Guerrero",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "pato",
+    "weekBefore":  "07-asteria",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "pato",
+                           "pj",
+                           "oj"
+                       ],
+    "hideStoryMode":  false,
+    "songs":  [
+                  [
+                      "un pato loco",
+                      "pato",
+                      [
+                          39,
+                          162,
+                          45
+                      ]
+                  ]
+              ],
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 12",
+    "freeplayColor":  [
+                          39,
+                          162,
+                          45
+                      ]
 }

@@ -1,67 +1,67 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.055,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "confused",
-			"text": "Okay, I think I'M gonna need to hit up FRM-SU-TKL after that."
-		},
-		{
-			"speed": 0.05,
-			"portrait": "amatheia",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Dustin! He's out cold..."
-		},
-		{
-			"speed": 0.045,
-			"portrait": "brooks",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Yeah, no shit! After all that, haha!"
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "worried",
-			"text": "Oh my. What about you, babe? Wanna take a break?"
-		},
-		{
-			"speed": 0.07,
-			"portrait": "bas",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "No breaks. My turn."
-		},
-		{
-			"speed": 0.04,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "No breaks needed! Hey, Bas."
-		},
-		{
-			"speed": 0.08,
-			"portrait": "bas",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "Hmph."
-		},
-		{
-			"speed": 0.03,
-			"portrait": "pj",
-			"boxState": "angry",
-			"expression": "cheeky",
-			"text": "I DON'T WANNA DO THE RI-"
-		},
-		{
-			"speed": 0.04,
-			"portrait": "bas",
-			"boxState": "angry",
-			"expression": "talk",
-			"text": "STOP."
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.055,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Okay, I think I'M gonna need to hit up FRM-SU-TKL after that."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "amatheia",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Dustin! He's out cold..."
+        },
+        {
+            "speed": 0.045,
+            "portrait": "brooks",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Yeah, no shit! After all that, haha!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Oh my. What about you, babe? Wanna take a break?"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "bas",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "No breaks. My turn."
+        },
+        {
+            "speed": 0.04,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "No breaks needed! Hey, Bas."
+        },
+        {
+            "speed": 0.08,
+            "portrait": "bas",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Hmph."
+        },
+        {
+            "speed": 0.03,
+            "portrait": "pj",
+            "boxState": "angry",
+            "expression": "cheeky",
+            "text": "I DON'T WANNA DO THE RI-"
+        },
+        {
+            "speed": 0.04,
+            "portrait": "bas",
+            "boxState": "angry",
+            "expression": "talk",
+            "text": "STOP."
+        }
+    ]
 }

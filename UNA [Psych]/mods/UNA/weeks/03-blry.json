@@ -1,59 +1,59 @@
 {
-	"storyName": "Blurry Reunion",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "philly",
-	"weekBefore": "02-lg",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"startUnlocked": false,
-	"hideStoryMode": false,
-	"songs": [
-		[
-			"Woah",
-			"brooks",
-			[
-				183,
-				190,
-				216
-			]
-		],
-		[
-			"XP",
-			"dustin",
-			[
-				60,
-				87,
-				223
-			]
-		],
-		[
-			"ARROZ",
-			"bas",
-			[
-				255,
-				255,
-				255
-			]
-		],
-		[
-			"H to O",
-			"amatheia",
-			[
-				255,
-				242,
-				68
-			]
-		]
-	],
-	"weekCharacters": [
-		"pico",
-		"pj",
-		"oj"
-	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "Blurry Reunion",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "philly",
+    "weekBefore":  "02-lg",
+    "freeplayColor":  [
+                          60,
+                          87,
+                          223
+                      ],
+    "startUnlocked":  true,
+    "hideStoryMode":  false,
+    "songs":  [
+                  [
+                      "Woah",
+                      "brooks",
+                      [
+                          183,
+                          190,
+                          216
+                      ]
+                  ],
+                  [
+                      "XP",
+                      "dustin",
+                      [
+                          60,
+                          87,
+                          223
+                      ]
+                  ],
+                  [
+                      "ARROZ",
+                      "bas",
+                      [
+                          255,
+                          255,
+                          255
+                      ]
+                  ],
+                  [
+                      "H to O",
+                      "amatheia",
+                      [
+                          255,
+                          242,
+                          68
+                      ]
+                  ]
+              ],
+    "weekCharacters":  [
+                           "pico",
+                           "pj",
+                           "oj"
+                       ],
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 3"
 }

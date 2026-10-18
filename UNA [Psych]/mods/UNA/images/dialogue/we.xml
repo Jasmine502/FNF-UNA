@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="we.png">
+	<SubTexture name="we talk instance 1" x="0" y="0" width="1211" height="1359"/>
+</TextureAtlas>

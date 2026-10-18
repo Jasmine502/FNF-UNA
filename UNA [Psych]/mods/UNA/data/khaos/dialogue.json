@@ -1,11 +1,88 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.1,
-			"portrait": "jaykakashi",
-			"boxState": "angry",
-			"expression": "intense",
-			"text": "arf arf"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Tch! How DARE you invoke that dead star's melody on my stage! Xerberus, I command you to kneel!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "intense",
+            "text": "Keep... Azzy's name... and my daughter's wife... out of your fucking mouth, Id."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "THERE HE IS! Welcome back to the land of the living, Darth Xerberus!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Insolent mutt! Emperor KOL and the E.Y.E.S. will have your head mounted in Safehouse Square for this!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "KOL?! Fuck KOL, and fuck that rigged KHAOS! trophy you bought him!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "Tell that clapped red toaster that if he ever brings his rustbucket, battery-licking ass near my family again --"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "-- I'll melt his cheap plastic chassis down into a fucking urinal cake!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "jaykakashi",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Man couldn't even drive in a straight line without wrapping himself around a lamppost, the absolute muppet!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "OOOOOOHHHHHH GOTEEM!! TALK YOUR SHIT, POPS!!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "wry",
+            "text": "I... actually feel a lot better hearing Mr. X call Emperor KOL a urinal cake."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "id",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "You want pandemonium?! Welcome to FINAL KHAOS! I'll bury all three of you!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "smug",
+            "text": "Sorry, Empress Bitch, we're about to tank your ratings! Let's fucking GO!"
+        }
+    ]
 }

@@ -1,50 +1,50 @@
 {
-	"storyName": "Be Cute",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"weekBefore": "05-jkb",
-	"startUnlocked": false,
-	"weekCharacters": [
-		"parents-christmas",
-		"pj",
-		"oj"
-	],
-	"songs": [
-		[
-			"Hotter Than U",
-			"monster",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"CUTE-BYTE.EXE",
-			"monster",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"Kooky",
-			"monster",
-			[
-				146,
-				113,
-				253
-			]
-		]
-	],
-	"hideStoryMode": false,
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "Be Cute",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "",
+    "freeplayColor":  [
+                          235,
+                          65,
+                          165
+                      ],
+    "weekBefore":  "05-jkb",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "parents-christmas",
+                           "pj",
+                           "oj"
+                       ],
+    "songs":  [
+                  [
+                      "Hotter Than U",
+                      "monster",
+                      [
+                          235,
+                          65,
+                          165
+                      ]
+                  ],
+                  [
+                      "CUTE-BYTE.EXE",
+                      "monster",
+                      [
+                          235,
+                          65,
+                          165
+                      ]
+                  ],
+                  [
+                      "Kooky",
+                      "monster",
+                      [
+                          235,
+                          65,
+                          165
+                      ]
+                  ]
+              ],
+    "hideStoryMode":  false,
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 6"
 }

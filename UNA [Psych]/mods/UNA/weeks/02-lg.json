@@ -1,50 +1,50 @@
 {
-	"storyName": "The Hermit",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "halloween",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"weekBefore": "01-jk",
-	"startUnlocked": false,
-	"weekCharacters": [
-		"littleghost",
-		"pj",
-		"oj"
-	],
-	"songs": [
-		[
-			"ghostling",
-			"littleghost",
-			[
-				140,
-				140,
-				140
-			]
-		],
-		[
-			"rapture",
-			"littleghost",
-			[
-				140,
-				140,
-				140
-			]
-		],
-		[
-			"mori",
-			"littleghost",
-			[
-				140,
-				140,
-				140
-			]
-		]
-	],
-	"hideStoryMode": false,
-	"weekName": "Custom Week",
-	"hiddenUntilUnlocked": true
+    "storyName":  "The Hermit",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "halloween",
+    "freeplayColor":  [
+                          140,
+                          140,
+                          140
+                      ],
+    "weekBefore":  "01-jk",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "littleghost",
+                           "pj",
+                           "oj"
+                       ],
+    "songs":  [
+                  [
+                      "ghostling",
+                      "littleghost",
+                      [
+                          140,
+                          140,
+                          140
+                      ]
+                  ],
+                  [
+                      "rapture",
+                      "littleghost",
+                      [
+                          140,
+                          140,
+                          140
+                      ]
+                  ],
+                  [
+                      "mori",
+                      "littleghost",
+                      [
+                          140,
+                          140,
+                          140
+                      ]
+                  ]
+              ],
+    "hideStoryMode":  false,
+    "weekName":  "Week 2",
+    "hiddenUntilUnlocked":  false
 }

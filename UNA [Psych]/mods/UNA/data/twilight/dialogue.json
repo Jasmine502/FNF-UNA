@@ -1,11 +1,67 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.06,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "embarrassed",
-			"text": "you're lookin kinda blue hour interlude"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "My daughter... I am so sorry for everything."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "For the pain I caused you and your father by cutting our time together."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "embarrassed",
+            "text": "Don't apologise, Mum! You didn't do anything wrong! I just..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "embarrassed",
+            "text": "I'm terrified of losing Pops and OJ the way I lost you."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "My only regret is that I won't be there beside you to see all the wonderful"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "things you'll do."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Even in the blue hour, when the sky grows dark..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "asteria",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "remember that you are part Star, Jasmine."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Blue hour interlude... Yeah. Let's keep singing before the page turns, Mum."
+        }
+    ]
 }

@@ -1,6 +1,6 @@
 {
-	"confirm_anim": "M Dad Idle",
-	"idle_anim": "LG IDLE",
+	"confirm_anim": "menu.png instance 1",
+	"idle_anim": "menu.png instance 1",
 	"position": [93, 155],
 	"scale": 0.5,
 	"image": "Menu_LG"

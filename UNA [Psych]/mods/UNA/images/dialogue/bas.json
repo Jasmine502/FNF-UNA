@@ -8,16 +8,17 @@
 	"animations": [
 		{
 			"anim": "talk",
-			"loop_offsets": [
-				0,
-				-30
-			],
-			"idle_offsets": [
-				0,
-				-30
-			],
-			"loop_name": "AMA dia",
-			"idle_name": "AMA dia0013"
+			"loop_offsets": [0, -30],
+			"idle_offsets": [0, -30],
+			"loop_name": "BAS dia",
+			"idle_name": "BAS dia0013"
+		},
+		{
+			"anim": "annoyed",
+			"loop_offsets": [0, -30],
+			"idle_offsets": [0, -30],
+			"loop_name": "BAS dia",
+			"idle_name": "BAS dia0013"
 		}
 	],
 	"image": "bas_dia_temp"

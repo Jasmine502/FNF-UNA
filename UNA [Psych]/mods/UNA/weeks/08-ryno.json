@@ -1,41 +1,41 @@
 {
-	"storyName": "The Blind Charger",
-	"difficulties": "Hard",
-	"hideFreeplay": false,
-	"weekBackground": "",
-	"weekBefore": "07-asteria",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"startUnlocked": false,
-	"hideStoryMode": false,
-	"songs": [
-		[
-			"RYNO",
-			"ryno",
-			[
-				147,
-				147,
-				147
-			]
-		],
-		[
-			"SERUS",
-			"ryno",
-			[
-				147,
-				147,
-				147
-			]
-		]
-	],
-	"weekCharacters": [
-		"ryno",
-		"pj",
-		"oj"
-	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "The Blind Charger",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "",
+    "weekBefore":  "07-asteria",
+    "freeplayColor":  [
+                          147,
+                          147,
+                          147
+                      ],
+    "startUnlocked":  true,
+    "hideStoryMode":  false,
+    "songs":  [
+                  [
+                      "RYNO",
+                      "ryno",
+                      [
+                          147,
+                          147,
+                          147
+                      ]
+                  ],
+                  [
+                      "SERUS",
+                      "ryno",
+                      [
+                          147,
+                          147,
+                          147
+                      ]
+                  ]
+              ],
+    "weekCharacters":  [
+                           "ryno",
+                           "pj",
+                           "oj"
+                       ],
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 8"
 }

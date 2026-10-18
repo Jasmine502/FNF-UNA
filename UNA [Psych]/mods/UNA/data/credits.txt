@@ -1,3 +1,13 @@
 UNA Mod Team
-Prod. Jay::pj::Creator, Producer, Charter::https://x.com/realprodjay::98FF98
-Mar::mar::Creator, Writer, Art, Animation::null::748500
+prod. jay::pj::Co-Creator, Music Producer, Composer, Charter & Dev (PJ, Xerberus, Pato)::https://linktr.ee/prod.jay::98FF98
+Mar::mar::Co-Creator, Lead Writer, Character Designer, Art & Animation (Little Ghost, B. Kyu)::https://fire-snail.itch.io::748500
+
+Special Thanks & Voices
+outczst::::Collaborator & Musical Features (Dustin Expee)::https://open.spotify.com/album/3USqfN4PUQt9BvXZaxSXPz::3C57DF
+Fozz::::Voice of Camille "OJ" (Recorded in a 5-minute Discord call)::null::783834
+
+Official UNA Links
+Welcome to UNA Wiki::pj::Read the Official Canon Encyclopedia & Lore::https://welcometouna.fandom.com/wiki/UNA_Wiki::A3B8B0
+UNA TV Tropes::pj::Check out the official UNA TV Tropes page::https://tvtropes.org/pmwiki/pmwiki.php/WebOriginal/UNA::FF85B3
+Jay's Itch.io::pj::Play more games in the UNAverse (Dungeon 52, LockChat, RUSTORATION)::https://prodjay.itch.io::474281
+Mar's Itch.io::mar::Check out Mar's interactive fiction & games::https://fire-snail.itch.io::748500

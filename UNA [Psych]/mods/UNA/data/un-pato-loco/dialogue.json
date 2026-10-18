@@ -1,18 +1,81 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "QUACK QUACK QUACK QUACK"
-		},
-		{
-			"speed": 0.05,
-			"portrait": "pato",
-			"boxState": "normal",
-			"expression": "indignant",
-			"text": "kys"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Uhhh, pookie? Why did we blink right into the E.Y.E.S. Precinct?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "And why is there a mallard duck in a sombrero staring us down?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pato",
+            "boxState": "normal",
+            "expression": "indignant",
+            "text": "¡CUAC! ¡CUAC! (¡Silencio, mocosas!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pato",
+            "boxState": "normal",
+            "expression": "indignant",
+            "text": "¡Estás en presencia del jefe Pato de la E.Y.E.S.!)"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "Oh my... That's Chief Officer Pato!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "I think he's ordering us to show respect to his badge!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Wait, is he speaking Spanish or just quacking angrily?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Yo Chief Pato, you got any grapes? Or do you need me to slice 'em first?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pato",
+            "boxState": "normal",
+            "expression": "glare",
+            "text": "¡CUAC, CUAC, CUAC! (¡Qué ridiculez!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pato",
+            "boxState": "normal",
+            "expression": "glare",
+            "text": "¡Prepárate para un método de interrogatorio poco ortodoxo!)"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "HE JUST PULLED A DAGGER IN HIS BEAK! Un pato loco on the beat - LET'S GO!"
+        }
+    ]
 }

@@ -1,0 +1,25 @@
+{
+	"dialogue_pos": "center",
+	"position": [
+		0,
+		-40
+	],
+	"no_antialiasing": false,
+	"scale": 0.48,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_offsets": [
+				0,
+				0
+			],
+			"loop_name": "we talk instance 1",
+			"idle_name": "we talk instance 1"
+		}
+	],
+	"image": "we"
+}

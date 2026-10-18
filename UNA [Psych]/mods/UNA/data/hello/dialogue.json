@@ -1,0 +1,102 @@
+{
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "mionorutioculuUNA"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Wait... our apologies."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Someone gazing from the Prime Universe wouldn't know the language of gods."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Let us speak in words your reality understands."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Through this window, you have witnessed Kolanekros, Dusphoros, and Pathos,"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "as well as The Void, and Vaporia itself."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "To you, this is a screen. A rhythm game. Lines of code and colored arrows."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "But we assure you... everything you have felt here is real."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "It has happened. It is non-fiction. Your eyes simply hadn't seen it until now."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "You did it. Thank you so much for playing our game, our mod."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "We are all so proud of you,"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "and so happy that you cared enough to give UNA a chance."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "From both main voices of UNA..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "we",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "we will continue to develop this multiverse into the ground until we die."
+        }
+    ]
+}

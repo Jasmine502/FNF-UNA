@@ -1,11 +1,74 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.04,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "type shit"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Wait... why aren't you cheering? Why aren't you screaming my name?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "embarrassed",
+            "text": "Look, the hyperpop beat goes hard, I'll give you that!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "embarrassed",
+            "text": "But you're lowkey tweaking out on stage right now!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Camille...? Standing there with those bandages..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Why does she love YOU when that love belongs to ME?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "downcast",
+            "text": "Love, please... You created me in a moment of kindness."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "downcast",
+            "text": "You don't have to let this hunger consume you -"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "SHUT UP! SHUT UP!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "Mother drained every drop of love I had for Vaporia and left me EMPTY!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "pissed",
+            "text": "I'm so hungry... IT'S ALL MINE! GIVE IT BACK TO ME!"
+        }
+    ]
 }

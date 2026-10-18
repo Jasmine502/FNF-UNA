@@ -1,4 +1,4 @@
-﻿{"ATLAS": {"SPRITES":[ 
+{"ATLAS": {"SPRITES":[ 
 {"SPRITE" : {"name": "0000","x":1028,"y":360,"w":90,"h":117,"rotated": false}},
 {"SPRITE" : {"name": "0001","x":1036,"y":1036,"w":133,"h":144,"rotated": false}},
 {"SPRITE" : {"name": "0002","x":473,"y":993,"w":179,"h":121,"rotated": false}},

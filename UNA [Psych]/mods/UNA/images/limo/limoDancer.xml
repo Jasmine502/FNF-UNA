@@ -1,0 +1,6 @@
+<TextureAtlas imagePath="limoDancer.png">
+	<SubTexture name="bg dancer sketch PINK instance 10000" x="0" y="0" width="1" height="1"/>
+	<SubTexture name="bg dancer sketch PINK instance 10001" x="0" y="0" width="1" height="1"/>
+	<SubTexture name="bg dancer sketch PINK instance 10002" x="0" y="0" width="1" height="1"/>
+	<SubTexture name="bg dancer sketch PINK instance 10003" x="0" y="0" width="1" height="1"/>
+</TextureAtlas>

@@ -1,11 +1,109 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "cheeky",
-			"text": "she's standing right behind me, isn't she?"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "It hurts... This borrowed vessel you gifted me is rejecting my very soul."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "downcast",
+            "text": "She's in so much pain, PJ... It's like she's melting into the floor itself."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Yo, timeout! Look, I don't know who this 'Super' person is, but I didn't"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "give you a busted body!"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "What is a God that is plagued by mortality?"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I built Synergasia, I reconstructed child after child in The Diamanti..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Yet none of them fill the void Love left behind. And sometimes..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I feel as if there was another before her."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "A blank space in my mind I cannot picture..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "A blank space...? Hearing you say that makes my chest tighten up."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Like a phantom ache you can't place... What did you give away?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "My head hurts just trying to think about it..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Like a memory that erased itself the moment we left."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Everything I touch fractures. Sing for me again, old friend..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Let the colour return before I dissolve completely."
+        }
+    ]
 }

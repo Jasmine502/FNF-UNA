@@ -1,50 +1,50 @@
 {
-	"storyName": "Mother's Mortality",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "limo",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"weekBefore": "03-blry",
-	"startUnlocked": false,
-	"weekCharacters": [
-		"mom",
-		"pj",
-		"oj"
-	],
-	"songs": [
-		[
-			"Miracle",
-			"mom",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"Exomorphosis",
-			"mom",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"Genesis",
-			"mom",
-			[
-				146,
-				113,
-				253
-			]
-		]
-	],
-	"hideStoryMode": false,
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "Mother\u0027s Mortality",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "limo",
+    "freeplayColor":  [
+                          230,
+                          200,
+                          110
+                      ],
+    "weekBefore":  "03-blry",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "mom",
+                           "pj",
+                           "oj"
+                       ],
+    "songs":  [
+                  [
+                      "Miracle",
+                      "mom",
+                      [
+                          230,
+                          200,
+                          110
+                      ]
+                  ],
+                  [
+                      "Exomorphosis",
+                      "mom",
+                      [
+                          230,
+                          200,
+                          110
+                      ]
+                  ],
+                  [
+                      "Genesis",
+                      "mom",
+                      [
+                          230,
+                          200,
+                          110
+                      ]
+                  ]
+              ],
+    "hideStoryMode":  false,
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 4"
 }

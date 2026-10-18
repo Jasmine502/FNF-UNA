@@ -1,32 +1,32 @@
 {
-	"storyName": "Date Night",
-	"difficulties": "Easy",
-	"hideFreeplay": false,
-	"weekBackground": "hap",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"weekBefore": "tutorial",
-	"startUnlocked": true,
-	"weekCharacters": [
-		"",
-		"pj",
-		"oj"
-	],
-	"songs": [
-		[
-			"hap",
-			"oj",
-			[
-				94,
-				55,
-				52
-			]
-		]
-	],
-	"hideStoryMode": false,
-	"weekName": "Custom Week",
-	"hiddenUntilUnlocked": false
+    "storyName":  "Date Night",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "hap",
+    "freeplayColor":  [
+                          94,
+                          55,
+                          52
+                      ],
+    "weekBefore":  "",
+    "startUnlocked":  true,
+    "weekCharacters":  [
+                           "",
+                           "pj",
+                           "oj"
+                       ],
+    "songs":  [
+                  [
+                      "hap",
+                      "oj",
+                      [
+                          94,
+                          55,
+                          52
+                      ]
+                  ]
+              ],
+    "hideStoryMode":  false,
+    "weekName":  "Week 0",
+    "hiddenUntilUnlocked":  false
 }

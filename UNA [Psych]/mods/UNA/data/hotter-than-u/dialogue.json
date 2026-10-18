@@ -1,11 +1,67 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "bkyu",
-			"boxState": "normal",
-			"expression": "talk",
-			"text": "don't hate me cuz im fine shyt"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Man, A.F. Mezmer Road is wrecked..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Wait, isn't that the pop idol from the Pop Krazy Kandy billboards?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "PJ... my chest hurts. That's B. Kyu. That's... Love. My creator."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Hiii my little fans~! Did you come all this way just to worship me?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "Adore me? Love me?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Yo, why has she got dried blood around her mouth?! Are you good, bruv?!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "I'm cute! I'm ALWAYS cute!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Hawt Gurl SumR never ends when you're God's favourite!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Her voice is trembling, Jas... She's starving. Stay on your guard."
+        }
+    ]
 }

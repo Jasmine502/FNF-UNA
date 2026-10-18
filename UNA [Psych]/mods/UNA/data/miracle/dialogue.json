@@ -1,11 +1,109 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "shocked",
-			"text": "hollow planet (2025) out on all stores now!"
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Woah..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Third Eye Express really dropped us in the middle of nowhere this time."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "It's so cold here, babe. And quiet..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Everything smells like metal and old ink."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "Yeah, this is Pathos. Wait..."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": "someone's sitting on that jagged throne up ahead."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Who dares intrude upon the Anthos...? Elin, I told you to leave me -"
+        },
+        {
+            "speed": 0.07,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "...Wait. That light. That warmth... Super? Is that you?"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Super? Nah fam, I'm PJ!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": "Though I AM super on the mic, if that's what you mean!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "startled",
+            "text": "Jas, be careful... I think that's Ego. THE Ego."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "You wear a new face, a new life, with no memory of what you gave me..."
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ego",
+            "boxState": "normal",
+            "expression": "talk",
+            "text": "Yet your essence still burns the same."
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "Okay, you're speaking in riddles and leaking black goo everywhere, Miss"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "cheeky",
+            "text": "God! Let's see if a beat clears your head!"
+        }
+    ]
 }

@@ -1,10 +1,10 @@
 {
-	"idle_anim": "JK IDLE",
+	"idle_anim": "menu.png instance 1",
 	"image": "Menu_JK",
 	"position": [
 		132,
 		214
 	],
 	"scale": 0.45,
-	"confirm_anim": "M Dad Idle"
+	"confirm_anim": "menu.png instance 1"
 }

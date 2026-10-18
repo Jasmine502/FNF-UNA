@@ -8,14 +8,15 @@
 	"animations": [
 		{
 			"anim": "talk",
-			"loop_offsets": [
-				0,
-				-44
-			],
-			"idle_offsets": [
-				0,
-				-44
-			],
+			"loop_offsets": [0, -44],
+			"idle_offsets": [0, -44],
+			"loop_name": "BRK dia",
+			"idle_name": "BRK dia0013"
+		},
+		{
+			"anim": "excited",
+			"loop_offsets": [0, -44],
+			"idle_offsets": [0, -44],
 			"loop_name": "BRK dia",
 			"idle_name": "BRK dia0013"
 		}

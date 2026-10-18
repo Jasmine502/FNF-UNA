@@ -1,10 +1,10 @@
 {
-	"confirm_anim": "MENU_PJ_TEMP",
-	"idle_anim": "MENU_PJ_TEMP",
+	"confirm_anim": "Menu_PJ_TEMP",
+	"idle_anim": "Menu_PJ_TEMP",
 	"position": [
 		51,
 		120
 	],
 	"scale": 0.65,
-	"image": "MENU_PJ_TEMP"
+	"image": "Menu_PJ_TEMP"
 }

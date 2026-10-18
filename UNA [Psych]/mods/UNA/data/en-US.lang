@@ -59,6 +59,45 @@ description_toastie: "Have you tried to run the game on a toaster?"
 achievement_debugger: "Debugger"
 description_debugger: "Beat the \"Test\" Stage from the Chart Editor."
 
+achievement_emotions: "emotions"
+description_emotions: "Complete PJ and OJ's date night (Week 0) in Story Mode."
+
+achievement_beans: "Beans"
+description_beans: "Complete XERBERUS (Week 1) in Story Mode."
+
+achievement_dysphoria: "Dysphoria"
+description_dysphoria: "Complete Little Ghost (Week 2) in Story Mode."
+
+achievement_blry: "BLRY"
+description_blry: "Complete BLRY (Week 3) in Story Mode."
+
+achievement_reality: "world's first reality"
+description_reality: "Complete Ego (Week 4) in Story Mode."
+
+achievement_diabolical: "DIABOLICAL"
+description_diabolical: "Complete Xerberus & Id (Week 5) in Story Mode."
+
+achievement_error: "my lost ERROR"
+description_error: "Complete B. Kyu (Week 6) in Story Mode."
+
+achievement_death: "death of a star"
+description_death: "Complete Asteria (Week 7) in Story Mode."
+
+achievement_udex: "Udex #15"
+description_udex: "Complete Ryno (SERUS)."
+
+achievement_levelup: "Level Up!"
+description_levelup: "Achieve a Full Combo (no misses, no bads) on any song on Hard difficulty."
+
+achievement_drugs: "drugs being sold at the park"
+description_drugs: "Survive Super Dustin's Fuel rush in XP on Hard with 90%+ accuracy."
+
+achievement_eye3: "eye3"
+description_eye3: "Keep an eye on the walls..."
+
+achievement_welcome: "WELCOME TO UNA"
+description_welcome: "Complete all songs in FNF - UNA."
+
 // Freeplay
 musicplayer_playing: "PLAYING: {1}"
 musicplayer_paused: "PLAYING: {1} (PAUSED)"

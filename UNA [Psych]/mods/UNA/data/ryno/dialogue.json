@@ -1,102 +1,109 @@
 {
-	"dialogue": [
-		{
-			"speed": 0.04,
-			"portrait": "dust_staff",
-			"boxState": "normal",
-			"expression": "panic",
-			"text": "Doctor, we have visual! Subject #015 is on the move in the South Lands and-"
-		},
-		{
-			"speed": 0.09,
-			"portrait": "ryno",
-			"boxState": "angry",
-			"expression": "neutral",
-			"text": "GRRROOOOAAAA..."
-		},
-		{
-			"speed": 0.08,
-			"portrait": "ryno",
-			"boxState": "normal",
-			"expression": "scanning",
-			"text": "THUMP... THUMP..."
-		},
-		{
-			"speed": 0.065,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "worried",
-			"text": "Ouch! What is that noise, babe? You overdosing on spicy ramen again?"
-		},
-		{
-			"speed": 0.04,
-			"portrait": "pj",
-			"boxState": "angry",
-			"expression": "shocked",
-			"text": "HOLY. SHIT. IT'S NOT MY STOMACH, BABE. IT'S..."
-		},
-		{
-			"speed": 0.035,
-			"portrait": "dust_staff",
-			"boxState": "angry",
-			"expression": "panic",
-			"text": "Asset #015 is now approaching... two unidentified civilians?! Wait, is that the demon's kid?"
-		},
-		{
-			"speed": 0.03,
-			"portrait": "dust_staff",
-			"boxState": "angry",
-			"expression": "panic",
-			"text": "MA'AM AND OTHER MA'AM, PLEASE BACK AWAY FROM THE UNAMON!"
-		},
-		{
-			"speed": 0.05,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "excited",
-			"text": "My sweet summer child. He's beautiful."
-		},
-		{
-			"speed": 0.07,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "questioning",
-			"text": "That's the rhino you doodled in The Book?"
-		},
-		{
-			"speed": 0.055,
-			"portrait": "pj",
-			"boxState": "normal",
-			"expression": "embarrassed",
-			"text": "Yeah... wait, shit. We're not supposed to sa-"
-		},
-		{
-			"speed": 0.06,
-			"portrait": "ryno",
-			"boxState": "normal",
-			"expression": "charging",
-			"text": "HNNGGGG! *SNORT!*"
-		},
-		{
-			"speed": 0.06,
-			"portrait": "oj",
-			"boxState": "normal",
-			"expression": "worried",
-			"text": "Baaabeee... He sounds like he's... gonna charge at you..."
-		},
-		{
-			"speed": 0.03,
-			"portrait": "pj",
-			"boxState": "angry",
-			"expression": "cheeky",
-			"text": "LUCKILY I'VE NEVER LOST A GAME OF CHICKEN!"
-		},
-		{
-			"speed": 0.035,
-			"portrait": "dust_staff",
-			"boxState": "angry",
-			"expression": "panic",
-			"text": "PLEASE DO NOT PLAY CHICKEN WITH THE ASTRAL UNAMON."
-		}
-	]
+    "dialogue": [
+        {
+            "speed": 0.04,
+            "portrait": "dust_staff",
+            "boxState": "normal",
+            "expression": "panic",
+            "text": "Doctor, we have visual! Subject #015 is on the move in the South Lands and-"
+        },
+        {
+            "speed": 0.09,
+            "portrait": "ryno",
+            "boxState": "angry",
+            "expression": "neutral",
+            "text": "GRRROOOOAAAA..."
+        },
+        {
+            "speed": 0.08,
+            "portrait": "ryno",
+            "boxState": "normal",
+            "expression": "scanning",
+            "text": "THUMP... THUMP..."
+        },
+        {
+            "speed": 0.065,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Ouch! What is that noise, babe? You overdosing on spicy ramen again?"
+        },
+        {
+            "speed": 0.04,
+            "portrait": "pj",
+            "boxState": "angry",
+            "expression": "shocked",
+            "text": "HOLY. SHIT. IT'S NOT MY STOMACH, BABE. IT'S..."
+        },
+        {
+            "speed": 0.035,
+            "portrait": "dust_staff",
+            "boxState": "angry",
+            "expression": "panic",
+            "text": "Asset #015 is now approaching... two unidentified civilians?!"
+        },
+        {
+            "speed": 0.035,
+            "portrait": "dust_staff",
+            "boxState": "angry",
+            "expression": "panic",
+            "text": "Wait, is that the demon's kid?"
+        },
+        {
+            "speed": 0.03,
+            "portrait": "dust_staff",
+            "boxState": "angry",
+            "expression": "panic",
+            "text": "MA'AM AND OTHER MA'AM, PLEASE BACK AWAY FROM THE UNAMON!"
+        },
+        {
+            "speed": 0.05,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "excited",
+            "text": "My sweet summer child. He's beautiful."
+        },
+        {
+            "speed": 0.07,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "questioning",
+            "text": "That's the rhino you doodled in The Book?"
+        },
+        {
+            "speed": 0.055,
+            "portrait": "pj",
+            "boxState": "normal",
+            "expression": "embarrassed",
+            "text": "Yeah... wait, shit. We're not supposed to sa-"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "ryno",
+            "boxState": "normal",
+            "expression": "charging",
+            "text": "HNNGGGG! *SNORT!*"
+        },
+        {
+            "speed": 0.06,
+            "portrait": "oj",
+            "boxState": "normal",
+            "expression": "worried",
+            "text": "Baaabeee... He sounds like he's... gonna charge at you..."
+        },
+        {
+            "speed": 0.03,
+            "portrait": "pj",
+            "boxState": "angry",
+            "expression": "cheeky",
+            "text": "LUCKILY I'VE NEVER LOST A GAME OF CHICKEN!"
+        },
+        {
+            "speed": 0.035,
+            "portrait": "dust_staff",
+            "boxState": "angry",
+            "expression": "panic",
+            "text": "PLEASE DO NOT PLAY CHICKEN WITH THE ASTRAL UNAMON."
+        }
+    ]
 }

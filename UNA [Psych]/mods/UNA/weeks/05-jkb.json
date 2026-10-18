@@ -1,50 +1,50 @@
 {
-	"storyName": "THIS ISN'T YOU!",
-	"difficulties": "Easy, Hard",
-	"hideFreeplay": false,
-	"weekBackground": "",
-	"weekBefore": "04-god",
-	"freeplayColor": [
-		146,
-		113,
-		253
-	],
-	"startUnlocked": false,
-	"hideStoryMode": false,
-	"songs": [
-		[
-			"Somadios",
-			"parents",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"Lilith",
-			"parents",
-			[
-				146,
-				113,
-				253
-			]
-		],
-		[
-			"Khaos",
-			"parents",
-			[
-				146,
-				113,
-				253
-			]
-		]
-	],
-	"weekCharacters": [
-		"parents-christmas",
-		"pj",
-		"oj"
-	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "Custom Week"
+    "storyName":  "THIS ISN\u0027T YOU!",
+    "difficulties":  "Hard",
+    "hideFreeplay":  false,
+    "weekBackground":  "",
+    "weekBefore":  "04-god",
+    "freeplayColor":  [
+                          185,
+                          25,
+                          45
+                      ],
+    "startUnlocked":  true,
+    "hideStoryMode":  false,
+    "songs":  [
+                  [
+                      "Somadios",
+                      "parents",
+                      [
+                          185,
+                          25,
+                          45
+                      ]
+                  ],
+                  [
+                      "Lilith",
+                      "parents",
+                      [
+                          185,
+                          25,
+                          45
+                      ]
+                  ],
+                  [
+                      "Khaos",
+                      "parents",
+                      [
+                          185,
+                          25,
+                          45
+                      ]
+                  ]
+              ],
+    "weekCharacters":  [
+                           "parents-christmas",
+                           "pj",
+                           "oj"
+                       ],
+    "hiddenUntilUnlocked":  false,
+    "weekName":  "Week 5"
 }

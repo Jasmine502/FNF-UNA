@@ -1,10 +1,10 @@
 {
 	"name": "UNA",
 	"description": "WELCOME TO UNA.",
-	"restart":false,
+	"restart": false,
 	"color": [170, 0, 255],
-	"runsGlobally": false,
+	"runsGlobally": true,
 	"discordRPC": "863222024192262205",
-	"iconFramerate": 10,
+	"iconFramerate": 0,
 	"enabled": true
 }

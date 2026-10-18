@@ -1949,7 +1949,7 @@
 		"needsVoices": true,
 		"sections": 0,
 		"validScore": true,
-		"stage": "limo",
+		"stage": "void",
 		"speed": 2.5,
 		"bpm": 140
 	}
