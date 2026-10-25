@@ -23,6 +23,7 @@ local serusChargeTriggered = false
 local kookyDropReached = false
 local vaporiaScale = 0.4
 local isOpponentSection = true
+local bkyuColorInverted = false
 
 local function pulseEdge(side, colorHex, startAlpha, duration)
     if lowQuality or not flashingLights then return end
@@ -56,6 +57,13 @@ function onCreatePost()
         game.showComboNum = false;
         game.showCombo = false;
     ]])
+
+    -- B. Kyu death laugh across all game modes (Story Mode and Freeplay)
+    if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
+        setPropertyFromClass('GameOverSubstate', 'deathSoundName', 'bkyu_laugh')
+    else
+        setPropertyFromClass('GameOverSubstate', 'deathSoundName', 'fnf_loss_sfx')
+    end
 
     -- HUD edge glows
     if not lowQuality then
@@ -203,6 +211,7 @@ function onDestroy()
     runHaxeCode([[
         if (game.camGame != null) game.camGame.setFilters([]);
         if (game.camHUD != null) game.camHUD.setFilters([]);
+        if (game.dad != null) game.dad.setColorTransform();
     ]])
 end
 
@@ -369,6 +378,11 @@ function onTimerCompleted(tag, loops, loopsLeft)
         setProperty('dad.y', baseDadY)
         setProperty('dad.alpha', 1.0)
         setObjectOrder('dadGroup', getObjectOrder('boyfriendGroup') - 1)
+    elseif tag == 'revertBkyuInvert' then
+        bkyuColorInverted = false
+        runHaxeCode([[
+            if (game.dad != null) game.dad.setColorTransform();
+        ]])
     end
 end
 
@@ -437,11 +451,17 @@ function onBeatHit()
         end
     end
 
-    -- CUTE-BYTE.EXE Drop: Cyan and Magenta strobe lights
+    -- CUTE-BYTE.EXE Drop: Cyan and Magenta strobe lights + visceral 4-on-the-floor kick shake
     if curSongKey == 'cute-byteexe' and curStep >= 432 and curStep < 576 then
         local strobeCol = (curBeat % 2 == 0) and '00FFFF' or 'FF00FF'
         pulseEdge('full', strobeCol, flashingLights and 0.24 or 0.12, (crochet / 1000) * 0.45)
-        cameraShake('camGame', 0.012, 0.1)
+        if curBeat % 4 == 0 and not mustHitSection then
+            -- Visceral heavy kick screenshake on the first kick of the four-on-the-floor drums during B. Kyu's drop
+            cameraShake('camGame', 0.038, 0.22)
+            cameraShake('camHUD', 0.012, 0.16)
+        else
+            cameraShake('camGame', 0.012, 0.1)
+        end
     end
 end
 
@@ -489,8 +509,8 @@ function opponentNoteHit(id, direction, noteType, isSustainNote)
         setProperty('dad.alpha', ghostAlpha)
     end
 
-    -- B. Kyu stereoscopic glitch & teleportation
-    if curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
+    -- B. Kyu stereoscopic glitch, color inversion & teleportation
+    if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
         local glitchBoost = (curSongKey == 'kooky') and 0.22 or 0.14
         bkyuGlitch = math.min(1.0, bkyuGlitch + glitchBoost)
 
@@ -509,6 +529,17 @@ function opponentNoteHit(id, direction, noteType, isSustainNote)
             local jy = math.random(-16, 16) * bkyuGlitch
             setProperty('dad.x', baseDadX + jx)
             setProperty('dad.y', baseDadY + jy)
+        end
+
+        -- Random chance color inversion glitch for B. Kyu herself (starts in CUTE-BYTE.EXE, never on Hotter Than U)
+        if (curSongKey == 'cute-byteexe' or curSongKey == 'kooky') and not bkyuColorInverted and not isSustainNote and math.random(1, 8) == 1 then
+            bkyuColorInverted = true
+            runHaxeCode([[
+                if (game.dad != null) {
+                    game.dad.setColorTransform(-1, -1, -1, 1, 255, 255, 255, 0);
+                }
+            ]])
+            runTimer('revertBkyuInvert', 0.12)
         end
 
         -- In kooky: icon twitch and teleporting when player has no notes (during opponent turns)
@@ -580,22 +611,32 @@ function goodNoteHit(id, direction, noteType, isSustainNote)
 end
 
 function onGameOver()
-    -- B. Kyu fake crash prank (50% chance on game over in Week 6)
     if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
-        if math.random(1, 2) == 1 then
-            runHaxeCode([[
-                lime.app.Application.current.window.alert(
-                    "Error!\n\nstates/PlayState.hx (line 1348)\nstates/PlayState.hx (line 507)\nflixel/FlxGame.hx (line 639)\n\nUncaught Error: Null Object Reference\n> Crash Handler written by: sqirra-rng",
-                    "Psych Engine - Fatal Error"
-                );
-                lime.app.Application.current.window.alert(
-                    "AHAHAHAHAHAHAHA!\n\nLOVE?! MINEMINEMINEMINE!\n\nDid you really think you could escape ME, Camille?\n\nDEVOUR. BITE. CHEW. DEVOUR.\n\n[FATAL EXCEPTION: B_KYU_CORRUPTION_OVERFLOW]",
-                    "B. KYU // LOVE.EXE"
-                );
-                Sys.exit(0);
-            ]])
-            return Function_Stop
+        cameraShake('other', 0.02, 0.4)
+        cameraShake('camHUD', 0.02, 0.4)
+        cameraShake('camGame', 0.02, 0.4)
+        if flashingLights then
+            cameraFlash('other', 'FF0055', 0.3, true)
         end
     end
     return Function_Continue
+end
+
+function onGameOverStart()
+    if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
+        runHaxeCode([[
+            // Keep music silent while B. Kyu's laugh plays (~2.0s duration)
+            new flixel.util.FlxTimer().start(0.05, function(tmr:flixel.util.FlxTimer) {
+                if (FlxG.sound.music != null) {
+                    FlxG.sound.music.volume = 0;
+                }
+            }, 38);
+            // Then cleanly fade in the game over music
+            new flixel.util.FlxTimer().start(2.0, function(tmr:flixel.util.FlxTimer) {
+                if (FlxG.sound.music != null) {
+                    FlxG.sound.music.fadeIn(0.8, 0, 1);
+                }
+            });
+        ]])
+    end
 end

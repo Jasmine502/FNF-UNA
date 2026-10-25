@@ -1,53 +1,39 @@
 {
     "dialogue": [
         {
+            "speed": 0.08,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "confused",
+            "text": " "
+        },
+        {
             "speed": 0.05,
+            "portrait": "bkyu",
+            "boxState": "normal",
+            "expression": "shocked",
+            "text": " "
+        },
+        {
+            "speed": 0.04,
             "portrait": "bkyu",
             "boxState": "excited",
             "expression": "excited",
-            "text": "AHAHAHAHAHAHAHA! LOVE?! MINEMINEMINEMINE!"
+            "text": " "
         },
         {
-            "speed": 0.05,
-            "portrait": "oj",
-            "boxState": "normal",
-            "expression": "startled",
-            "text": "She's completely lost control!"
+            "speed": 0.03,
+            "portrait": "bkyu",
+            "boxState": "excited",
+            "expression": "pissed",
+            "text": " "
         },
         {
-            "speed": 0.05,
-            "portrait": "pj",
-            "boxState": "normal",
-            "expression": "talk",
-            "text": "Get behind me, my tangerine."
-        },
-        {
-            "speed": 0.05,
-            "portrait": "pj",
-            "boxState": "normal",
-            "expression": "talk",
-            "text": "Nobody touches my soulmate - not even her creator."
-        },
-        {
-            "speed": 0.05,
+            "speed": 0.04,
             "portrait": "bkyu",
             "boxState": "normal",
             "expression": "pissed",
-            "text": "BITE! CHEW! DEVOUR!"
-        },
-        {
-            "speed": 0.05,
-            "portrait": "bkyu",
-            "boxState": "normal",
-            "expression": "pissed",
-            "text": "Let's see how sweet your adoration tastes when you BREAK!"
-        },
-        {
-            "speed": 0.05,
-            "portrait": "pj",
-            "boxState": "normal",
-            "expression": "cheeky",
-            "text": "Sorry B. Kyu, the only thing breaking tonight is this beat! Lock in!"
+            "text": " "
         }
     ]
 }
