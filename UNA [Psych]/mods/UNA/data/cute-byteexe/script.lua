@@ -17,7 +17,7 @@ function onTimerCompleted(tag, loops, loopsLeft)
 end
 
 function onNextDialogue(count)
-	-- DDLC dialogue music fuckeries & portrait jitter
+	-- ddlc dialogue music fuckeries
 	if count >= 2 then
 		cameraShake('hud', 0.012, 0.15)
 		if flashingLights and math.random(1, 2) == 1 then
@@ -27,23 +27,18 @@ function onNextDialogue(count)
 		runHaxeCode([[
 			var r = FlxG.random.int(0, 4);
 			if (r == 0) {
-				// pitch drop
 				FlxG.sound.music.pitch = 0.4;
 				new flixel.util.FlxTimer().start(0.35, function(tmr) { FlxG.sound.music.pitch = 1.0; });
 			} else if (r == 1) {
-				// high-pitched speedup stutter
 				FlxG.sound.music.pitch = 1.7;
 				new flixel.util.FlxTimer().start(0.3, function(tmr) { FlxG.sound.music.pitch = 1.0; });
 			} else if (r == 2) {
-				// sudden silence / dropout
 				FlxG.sound.music.volume = 0;
 				FlxG.sound.music.fadeIn(0.4, 0, 1.0);
 			} else if (r == 3) {
-				// left ear pan
 				FlxG.sound.music.pan = -0.95;
 				new flixel.util.FlxTimer().start(0.4, function(tmr) { FlxG.sound.music.pan = 0; });
 			} else {
-				// right ear pan
 				FlxG.sound.music.pan = 0.95;
 				new flixel.util.FlxTimer().start(0.4, function(tmr) { FlxG.sound.music.pan = 0; });
 			}

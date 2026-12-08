@@ -4,7 +4,6 @@ function onStartCountdown()
 	if not allowCountdown and isStoryMode and not seenCutscene then
 		setProperty('inCutscene', true)
 
-		-- Jumpscare sting: Full-scaled B. Kyu dialogue portrait fills screen before first dialogue
 		makeLuaSprite('bkyu_jump_bg', '', -200, -200)
 		makeGraphic('bkyu_jump_bg', 1680, 1120, '000000')
 		setObjectCamera('bkyu_jump_bg', 'other')
