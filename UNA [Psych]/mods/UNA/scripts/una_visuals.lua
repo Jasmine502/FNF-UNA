@@ -21,6 +21,7 @@ local kookyDropReached = false
 local vaporiaScale = 0.4
 local isOpponentSection = true
 local bkyuColorInverted = false
+local bkyuCrashTriggered = false
 
 local function pulseEdge(side, colorHex, startAlpha, duration)
 	if lowQuality or not flashingLights then return end
@@ -73,9 +74,9 @@ function onCreatePost()
 	]])
 
 	if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
-		setPropertyFromClass('GameOverSubstate', 'deathSoundName', 'bkyu_laugh')
+		setPropertyFromClass('substates.GameOverSubstate', 'deathSoundName', 'bkyu_laugh')
 	else
-		setPropertyFromClass('GameOverSubstate', 'deathSoundName', 'fnf_loss_sfx')
+		setPropertyFromClass('substates.GameOverSubstate', 'deathSoundName', 'fnf_loss_sfx')
 	end
 
 	if not lowQuality then
@@ -354,6 +355,16 @@ function onTimerCompleted(tag, loops, loopsLeft)
 		runHaxeCode([[
 			game.dad.setColorTransform();
 		]])
+	elseif tag == 'bkyuFakeCrash' then
+		runHaxeCode([[
+			import lime.app.Application;
+			import Sys;
+			Application.current.window.alert(
+				"AHAHAHA! MY FANS DIE FOR ME!\nYOU JUST DIED FOR NOTHING!",
+				"MY_LOST_ERROR"
+			);
+			Sys.exit(0);
+		]])
 	end
 end
 
@@ -545,11 +556,25 @@ end
 
 function onGameOver()
 	if curSongKey == 'hotter-than-u' or curSongKey == 'cute-byteexe' or curSongKey == 'kooky' then
+		if bkyuCrashTriggered then
+			return Function_Stop
+		end
 		cameraShake('other', 0.02, 0.4)
 		cameraShake('camHUD', 0.02, 0.4)
 		cameraShake('camGame', 0.02, 0.4)
 		if flashingLights then
 			cameraFlash('other', 'FF0055', 0.3, true)
+		end
+		if not isStoryMode and math.random(1, 2) == 1 then
+			bkyuCrashTriggered = true
+			playSound('bkyu_laugh', 1.0)
+			runHaxeCode([[
+				if (FlxG.sound.music != null) FlxG.sound.music.stop();
+				if (game.vocals != null) game.vocals.stop();
+				if (game.opponentVocals != null) game.opponentVocals.stop();
+			]])
+			runTimer('bkyuFakeCrash', 0.35)
+			return Function_Stop
 		end
 	end
 	return Function_Continue
